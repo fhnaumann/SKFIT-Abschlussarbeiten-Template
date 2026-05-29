@@ -43,10 +43,9 @@ Install the [Tinymist](https://marketplace.visualstudio.com/items?itemName=myria
 
 ## Getting started
 
-1. Fork this repository
-2. Switch to the `typst` branch
-3. Open `main.typ` in VS Code (or the Typst web app)
-4. Edit the title page, chapters, and `references.bib` as needed
-5. Build: `typst compile main.typ` or use the Tinymist live preview
+1. On GitHub, make sure you are on the `typst` branch, then download the ZIP (Code → Download ZIP)
+2. Extract the archive and open the folder in VS Code (or upload it to the Typst web app)
+3. Edit the title page, chapters, and `references.bib` as needed
+4. Build: `typst compile main.typ` or use the Tinymist live preview
 
 &copy; Felix Naumann, 2025
