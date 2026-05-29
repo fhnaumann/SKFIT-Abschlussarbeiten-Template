@@ -12,7 +12,7 @@
   margin: (inside: 3cm, outside: 2.5cm, top: 4.5cm, bottom: 3cm),
   numbering: "1",
   header: context if here().page() == query(<title-page>).first().location().page() {
-    pad(left: -1.5cm, bottom: -2.5cm, align(left, image("Logo_IMI.pdf", height: 4cm)))
+    pad(left: -1.5cm, bottom: -2.5cm, align(left, image("images/Logo_IMI.pdf", height: 4cm)))
   } else if here().page() >= query(<start-arabic>).first().location().page() {
     if page.numbering == none { return }
     let chapter-starts = query(heading.where(level: 1)).map(h => h.location().page())
@@ -36,7 +36,7 @@
     if page.numbering == none { return }
 
     if current == title-p {
-      align(right, image("uzl-thesis-logo-slogan.pdf"))
+      align(right, image("images/uzl-thesis-logo-slogan.pdf"))
     } else if current < arabic-p {
       align(center, page-display("i"))
     } else {
