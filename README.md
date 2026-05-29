@@ -2,6 +2,11 @@
 
 This is a template for writing your thesis in LaTeX at SKFIT. It is an adapted version of Prof. Tantau's default UzL template.
 
+## Typst alternative
+
+A Typst version of this template is available on the [`typst` branch](../../tree/typst).
+See its README for setup instructions (installation, font requirements, VS Code integration).
+
 ## Getting started
 
 ### Installing a TeX Distribution
